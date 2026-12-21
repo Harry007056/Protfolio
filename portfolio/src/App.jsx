@@ -48,14 +48,14 @@ const SKILLS_DATA = [
 
 const PROJECTS_DATA = [
   {
-    name: 'CommerceFlow',
-    short: 'A conversion-first commerce platform with secure checkout and dashboards for growth teams.',
-    problem: 'Small businesses needed a reliable online store that could scale without sacrificing speed or trust.',
-    solution: 'Built a full-stack commerce experience with Stripe payments, authentication, search, and inventory management.',
-    impact: ['Reduced checkout failures by 35%', 'Processed 5,000+ test transactions', 'Raised Lighthouse score from 72 to 98'],
-    role: 'Full-stack builder and UI engineer',
+    name: 'BellBite Campus Online canteen and food ordering System',
+    short: 'An online campus canteen platform for browsing menus and ordering food ahead.',
+    problem: 'Students often spend valuable break time waiting in canteen queues, while staff handle orders manually during busy periods.',
+    solution: 'BellBite lets students view available food and place orders online, helping canteen staff organize incoming orders more efficiently.',
+    impact: ['Makes campus food ordering more convenient for students', 'Helps reduce time spent waiting in queues', 'Gives canteen staff a clearer way to manage orders during peak hours'],
+    role: 'Full-stack builder',
     dates: '2024 — Present',
-    demo: 'https://example.com/commerceflow',
+    demo: 'https://bell-bite-campus.vercel.app',
     github: 'https://github.com/Harry007056',
     tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
   },
